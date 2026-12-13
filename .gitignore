@@ -1,0 +1,8 @@
+Main/target/classes/module-info.class
+Main/target/classes/com/mycompany/main/App.class
+Main/target/classes/com/mycompany/main/DomesticFlight.class
+Main/target/classes/com/mycompany/main/InternationalFlight.class
+Main/target/classes/com/mycompany/main/Passenger.class
+Main/target/classes/com/mycompany/main/SystemInfo.class
+target/
+*.class
