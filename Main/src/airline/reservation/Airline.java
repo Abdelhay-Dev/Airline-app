@@ -90,6 +90,7 @@ public class Airline {
         }
         Booking newBooking = new Booking(passenger, flight, seat);
         bookings.add(newBooking);
+        FileManager.saveAll(this);
         return newBooking;
     }
 
@@ -107,6 +108,7 @@ public class Airline {
     public void cancelBooking(String bookingId) throws BookingException {
         Booking booking = findBookingById(bookingId);
         booking.cancelBooking();
+        FileManager.saveAll(this);
     }
 
     // Calculate total revenue from all CONFIRMED bookings
