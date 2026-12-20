@@ -30,7 +30,17 @@ public class AirlineApp extends Application {
     public void start(Stage primaryStage) {
         // 1. Initialize Backend & Seed Database
         airline = new Airline("EgyptAir");
-        FlightDatabase.populateDatabase(airline);
+        airline = new Airline("EgyptAir");
+        java.io.File flightsFile = new java.io.File("flights.txt");
+        if (!flightsFile.exists()){
+            // Only create default data if the file truly does not exist
+            FlightDatabase.populateDatabase(airline);
+            FileManager.saveAll(airline);
+        }
+        else {
+            FileManager.loadFlights(airline);
+            FileManager.loadBookings(airline);
+        }
 
         flightObservableList = FXCollections.observableArrayList(airline.getFlights());
         bookingObservableList = FXCollections.observableArrayList(airline.getBookings());
