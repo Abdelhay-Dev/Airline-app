@@ -1,0 +1,25 @@
+DOM|MS101|Cairo|Sharm El Sheikh|PL-A320|Airbus A320|4|2|2026-12-25T14:30|2026-12-25T15:30|120.0|25.0|false|1A:Business:true,1B:Business:false,10A:Economy:true,10B:Economy:false
+DOM|MS205|Cairo|Luxor|PL-E190|Embraer E190|3|3|2026-12-23T08:00|2026-12-23T09:10|90.0|15.0|false|1A:Business:false,5A:Economy:false,5B:Economy:false
+INTL|MS990|Cairo|New York|PL-B777|Boeing 777-300ER|4|4|2026-12-24T09:00|2026-12-24T21:00|850.0|150.0|true|1A:Business:false,2A:Business:false,20A:Economy:false,20B:Economy:false
+INTL|MS912|Cairo|Dubai|PL-A330|Airbus A330|4|4|2026-12-24T16:45|2026-12-24T20:15|320.0|60.0|false|1A:Business:false,1B:Business:false,14A:Economy:false,14B:Economy:false
+INTL|MS850|Cairo|Sao Paulo|PL-B787|Boeing 787 Dreamliner|3|3|2026-12-26T23:15|2026-12-27T13:45|980.0|180.0|true|1A:Business:false,15A:Economy:false,15B:Economy:false
+DOM|MS300|Alexandria|Hurghada|PL-A320B|Airbus A320|2|0|2026-12-25T10:00|2026-12-25T11:15|110.0|20.0|false|1A:Business:true,8A:Economy:true
+DOM|MS104|Cairo|Aswan|PL-A220|Airbus A220-300|6|6|2026-12-23T11:00|2026-12-23T12:25|95.0|18.0|false|1A:Business:false,1B:Business:false,6A:Economy:false,6B:Economy:false,7A:Economy:false,7B:Economy:false
+DOM|MS108|Cairo|Hurghada|PL-A320C|Airbus A320|6|4|2026-12-24T06:30|2026-12-24T07:35|105.0|20.0|false|1A:Business:true,1B:Business:false,9A:Economy:false,9B:Economy:true,10A:Economy:false,10B:Economy:false
+DOM|MS112|Cairo|Alexandria|PL-E190B|Embraer E190|4|4|2026-12-23T19:00|2026-12-23T19:50|65.0|12.0|false|1A:Business:false,4A:Economy:false,4B:Economy:false,5A:Economy:false
+DOM|MS120|Sharm El Sheikh|Cairo|PL-A320D|Airbus A320|6|6|2026-12-27T18:00|2026-12-27T19:00|115.0|22.0|false|1A:Business:false,1B:Business:false,11A:Economy:false,11B:Economy:false,12A:Economy:false,12B:Economy:false
+DOM|MS130|Hurghada|Cairo|PL-B737A|Boeing 737-800|5|5|2026-12-28T13:15|2026-12-28T14:20|108.0|20.0|false|1A:Business:false,8A:Economy:false,8B:Economy:false,9A:Economy:false,9B:Economy:false
+DOM|MS140|Luxor|Aswan|PL-E190C|Embraer E190|4|4|2026-12-26T09:30|2026-12-26T10:15|75.0|10.0|false|1A:Business:false,3A:Economy:false,3B:Economy:false,4A:Economy:false
+DOM|MS150|Cairo|Marsa Alam|PL-A220B|Airbus A220-300|4|2|2026-12-29T07:45|2026-12-29T09:05|135.0|25.0|false|1A:Business:true,1B:Business:false,12A:Economy:true,12B:Economy:false
+DOM|MS160|Alexandria|Sharm El Sheikh|PL-A320E|Airbus A320|4|0|2026-12-28T16:00|2026-12-28T17:15|125.0|22.0|false|1A:Business:true,1B:Business:true,7A:Economy:true,7B:Economy:true
+INTL|MS777|Cairo|London|PL-B787B|Boeing 787-9|8|8|2026-12-25T09:30|2026-12-25T14:45|520.0|110.0|true|1A:Business:false,1B:Business:false,2A:Business:false,2B:Business:false,18A:Economy:false,18B:Economy:false,19A:Economy:false,19B:Economy:false
+INTL|MS799|Cairo|Paris|PL-A330B|Airbus A330-300|6|6|2026-12-26T10:15|2026-12-26T14:55|480.0|95.0|true|1A:Business:false,1B:Business:false,16A:Economy:false,16B:Economy:false,17A:Economy:false,17B:Economy:false
+INTL|MS705|Cairo|Rome|PL-B737B|Boeing 737-800|6|6|2026-12-27T11:20|2026-12-27T14:50|340.0|75.0|true|1A:Business:false,1B:Business:false,10A:Economy:false,10B:Economy:false,11A:Economy:false,11B:Economy:false
+INTL|MS785|Cairo|Frankfurt|PL-A321N|Airbus A321neo|6|6|2026-12-28T08:40|2026-12-28T13:10|410.0|85.0|true|1A:Business:false,1B:Business:false,14A:Economy:false,14B:Economy:false,15A:Economy:false,15B:Economy:false
+INTL|MS737|Cairo|Istanbul|PL-B737C|Boeing 737-800|6|5|2026-12-24T12:00|2026-12-24T14:25|260.0|50.0|false|1A:Business:true,1B:Business:false,12A:Economy:false,12B:Economy:false,13A:Economy:false,13B:Economy:false
+INTL|MS664|Cairo|Jeddah|PL-A330C|Airbus A330|8|8|2026-12-23T22:00|2026-12-24T00:15|240.0|45.0|false|1A:Business:false,1B:Business:false,2A:Business:false,2B:Business:false,20A:Economy:false,20B:Economy:false,21A:Economy:false,21B:Economy:false
+INTL|MS650|Cairo|Riyadh|PL-B737D|Boeing 737-800|6|6|2026-12-25T17:30|2026-12-25T20:10|275.0|55.0|false|1A:Business:false,1B:Business:false,11A:Economy:false,11B:Economy:false,12A:Economy:false,12B:Economy:false
+INTL|MS901|Cairo|Doha|PL-B787C|Boeing 787 Dreamliner|6|6|2026-12-26T15:00|2026-12-26T18:20|310.0|60.0|false|1A:Business:false,1B:Business:false,14A:Economy:false,14B:Economy:false,15A:Economy:false,15B:Economy:false
+INTL|MS964|Cairo|Tokyo|PL-B777B|Boeing 777-300ER|6|6|2026-12-29T23:55|2026-12-30T18:30|1150.0|200.0|true|1A:Business:false,1B:Business:false,2A:Business:false,25A:Economy:false,25B:Economy:false,26A:Economy:false
+INTL|MS888|Cairo|Toronto|PL-B777C|Boeing 777-300ER|6|6|2026-12-30T01:30|2026-12-30T13:45|920.0|170.0|true|1A:Business:false,1B:Business:false,22A:Economy:false,22B:Economy:false,23A:Economy:false,23B:Economy:false
+INTL|MS830|Cairo|Casablanca|PL-B737E|Boeing 737-800|6|6|2026-12-27T09:10|2026-12-27T14:30|360.0|70.0|false|1A:Business:false,1B:Business:false,10A:Economy:false,10B:Economy:false,11A:Economy:false,11B:Economy:false
