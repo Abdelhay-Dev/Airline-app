@@ -47,7 +47,7 @@ public class Passenger {
         String trimmed = name.trim();
         // Requires at least two names (letters only, minimum 2 letters each) separated by space(s)
         if (!trimmed.matches("^[\\p{L}]{2,}(\\s+[\\p{L}]{2,})+$")) {
-            throw new IllegalArgumentException("Full name must contain at least two names (letters only, e.g., Mohammed Bakr).");
+            throw new IllegalArgumentException("Full name must contain at least two names (letters only, e.g., Abdelrahman Aly).");
         }
         this.name = trimmed;
     }

@@ -175,7 +175,7 @@ public class AirlineApp extends Application {
         formGrid.setVgap(10);
 
         TextField pNameField = new TextField();
-        pNameField.setPromptText("At least 2 names (e.g., Mohammed Bakr)");
+        pNameField.setPromptText("At least 2 names (e.g., Abdelrahman Aly)");
 
         TextField passportField = new TextField();
         passportField.setPromptText("6-9 chars (e.g., A12345678)");
