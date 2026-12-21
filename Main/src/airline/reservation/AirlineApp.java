@@ -175,10 +175,10 @@ public class AirlineApp extends Application {
         formGrid.setVgap(10);
 
         TextField pNameField = new TextField();
-        pNameField.setPromptText("At least 2 names (e.g., Abdelrahman Aly)");
+        pNameField.setPromptText("At least 2 names (e.g., Mohammed Bakr)");
 
         TextField passportField = new TextField();
-        passportField.setPromptText("6-9 chars (e.g., A12345678)");
+        passportField.setPromptText("Required for INTL only");
 
         // Fixed '+' label next to the phone input field
         Label plusLabel = new Label("+");
@@ -230,13 +230,20 @@ public class AirlineApp extends Application {
             }
 
             try {
+                // Check passport requirement ONLY for International flights
+                String passportText = passportField.getText().trim();
+                if (selectedFlight instanceof InternationalFlight && passportText.isEmpty()) {
+                    showAlert(Alert.AlertType.WARNING, "Passport Required", "Passport number is required for international flights.");
+                    return;
+                }
+
                 // Automatically prepend '+' if user didn't type it
                 String rawPhone = phoneField.getText().trim();
                 String fullPhone = rawPhone.startsWith("+") ? rawPhone : "+" + rawPhone;
 
                 Passenger passenger = new Passenger(
                         pNameField.getText(),
-                        passportField.getText(),
+                        passportText,
                         fullPhone
                 );
 

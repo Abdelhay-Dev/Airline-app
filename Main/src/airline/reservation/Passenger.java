@@ -47,7 +47,7 @@ public class Passenger {
         String trimmed = name.trim();
         // Requires at least two names (letters only, minimum 2 letters each) separated by space(s)
         if (!trimmed.matches("^[\\p{L}]{2,}(\\s+[\\p{L}]{2,})+$")) {
-            throw new IllegalArgumentException("Full name must contain at least two names (letters only, e.g., Abdelrahman Aly).");
+            throw new IllegalArgumentException("Full name must contain at least two names (letters only, e.g., Mohammed Bakr).");
         }
         this.name = trimmed;
     }
@@ -57,11 +57,13 @@ public class Passenger {
     }
 
     public void setPassportNumber(String passportNumber) {
+        // Optional for domestic flights: store "N/A" if left blank
         if (passportNumber == null || passportNumber.isBlank()) {
-            throw new IllegalArgumentException("Passport number cannot be empty.");
+            this.passportNumber = "N/A";
+            return;
         }
         String trimmed = passportNumber.trim().toUpperCase();
-        if (!trimmed.matches("^[A-Z0-9]{6,9}$")) {
+        if (!trimmed.equals("N/A") && !trimmed.matches("^[A-Z0-9]{6,9}$")) {
             throw new IllegalArgumentException("Passport number must be 6 to 9 letters/digits only (e.g., A12345678).");
         }
         this.passportNumber = trimmed;
