@@ -175,13 +175,20 @@ public class AirlineApp extends Application {
         formGrid.setVgap(10);
 
         TextField pNameField = new TextField();
-        pNameField.setPromptText("Letters only (e.g., Mohammed Bakr)");
+        pNameField.setPromptText("At least 2 names (e.g., Mohammed Bakr)");
 
         TextField passportField = new TextField();
         passportField.setPromptText("6-9 chars (e.g., A12345678)");
 
+        // Fixed '+' label next to the phone input field
+        Label plusLabel = new Label("+");
+        plusLabel.setStyle("-fx-font-weight: bold; -fx-font-size: 14px;");
+
         TextField phoneField = new TextField();
-        phoneField.setPromptText("10-15 digits (e.g., 01012345678)");
+        phoneField.setPromptText("e.g., 201012345678");
+
+        HBox phoneBox = new HBox(5, plusLabel, phoneField);
+        phoneBox.setAlignment(Pos.CENTER_LEFT);
 
         ComboBox<Seat> seatComboBox = new ComboBox<>();
         seatComboBox.setPromptText("Select Seat");
@@ -223,10 +230,14 @@ public class AirlineApp extends Application {
             }
 
             try {
+                // Automatically prepend '+' if user didn't type it
+                String rawPhone = phoneField.getText().trim();
+                String fullPhone = rawPhone.startsWith("+") ? rawPhone : "+" + rawPhone;
+
                 Passenger passenger = new Passenger(
                         pNameField.getText(),
                         passportField.getText(),
-                        phoneField.getText()
+                        fullPhone
                 );
 
                 Booking newBooking = airline.createBooking(passenger, selectedFlight, selectedSeat);
@@ -249,7 +260,7 @@ public class AirlineApp extends Application {
         });
 
         formGrid.addRow(0, new Label("Full Name:"), pNameField, new Label("Passport #:"), passportField, new Label("Select Seat:"), seatComboBox);
-        formGrid.addRow(1, new Label("Phone #:"), phoneField, dynamicPriceLabel, bookBtn);
+        formGrid.addRow(1, new Label("Phone #:"), phoneBox, dynamicPriceLabel, bookBtn);
 
         bookingBox.getChildren().addAll(formTitle, formGrid);
         root.setBottom(bookingBox);

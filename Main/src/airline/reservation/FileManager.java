@@ -234,11 +234,11 @@ public class FileManager {
         airline.addFlight(f5);
         airline.addFlight(f6);
 
-        // Pre-book f6 (Sold-Out case) and 1 seat on f1
+        // Pre-book f6 (Sold-Out case) and 1 seat on f1 (with valid '+' international phone format)
         try {
-            Passenger dummy1 = new Passenger("P-900001", "Omar Khaled", "C11223344", "01000000001");
-            Passenger dummy2 = new Passenger("P-900002", "Sara Mahmoud", "C55667788", "01000000002");
-            Passenger dummy3 = new Passenger("P-900003", "Youssef Ali", "C99887766", "01000000003");
+            Passenger dummy1 = new Passenger("P-900001", "Omar Khaled", "C11223344", "+201000000001");
+            Passenger dummy2 = new Passenger("P-900002", "Sara Mahmoud", "C55667788", "+201000000002");
+            Passenger dummy3 = new Passenger("P-900003", "Youssef Ali", "C99887766", "+201000000003");
 
             airline.createBooking(dummy1, f6, f6.findSeat("1A"));
             airline.createBooking(dummy2, f6, f6.findSeat("8A"));

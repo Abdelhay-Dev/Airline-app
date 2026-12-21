@@ -45,8 +45,9 @@ public class Passenger {
             throw new IllegalArgumentException("Passenger name cannot be empty.");
         }
         String trimmed = name.trim();
-        if (!trimmed.matches("^[\\p{L} ]{2,}$")) {
-            throw new IllegalArgumentException("Full name must contain letters only (no numbers or symbols) and be at least 2 characters.");
+        // Requires at least two names (letters only, minimum 2 letters each) separated by space(s)
+        if (!trimmed.matches("^[\\p{L}]{2,}(\\s+[\\p{L}]{2,})+$")) {
+            throw new IllegalArgumentException("Full name must contain at least two names (letters only, e.g., Mohammed Bakr).");
         }
         this.name = trimmed;
     }
@@ -75,8 +76,9 @@ public class Passenger {
             throw new IllegalArgumentException("Phone number cannot be empty.");
         }
         String trimmed = phone.trim();
-        if (!trimmed.matches("^\\+?[0-9]{10,15}$")) {
-            throw new IllegalArgumentException("Phone number must contain 10 to 15 digits only (e.g., 01012345678).");
+        // Requires leading '+' for international country code followed by 10 to 15 digits
+        if (!trimmed.matches("^\\+[0-9]{10,15}$")) {
+            throw new IllegalArgumentException("Phone number must start with '+' followed by 10 to 15 digits (e.g., +201012345678).");
         }
         this.phone = trimmed;
     }
